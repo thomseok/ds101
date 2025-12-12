@@ -1,13 +1,14 @@
 import os
 from datetime import datetime
+from estructuras_lineales import ListaEnlazada
 
-RUTA_BASE = r"/home/thomseok/Work/ds-project"
+RUTA_BASE = r"/home/thomseok/Work/ds101"
 FILE_REPORTES = os.path.join(RUTA_BASE, "reportes.txt")
 
 class NodoArbol:
     def __init__(self, texto, es_hoja=False, accion=None, etiqueta_input=None):
         self.texto = texto
-        self.hijos = []
+        self.hijos = ListaEnlazada()
         self.es_hoja = es_hoja
         self.accion = accion 
         self.etiqueta_input = etiqueta_input 
